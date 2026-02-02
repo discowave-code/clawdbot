@@ -332,7 +332,7 @@ Details: [Security guide](https://docs.clawd.bot/gateway/security) · [Docker + 
 - Optional: set `channels.telegram.groups` (with `channels.telegram.groups."*".requireMention`); when set, it is a group allowlist (include `"*"` to allow all). Also `channels.telegram.allowFrom` or `channels.telegram.webhookUrl` as needed.
 
 ```json5
-{
+{ 
   channels: {
     telegram: {
       botToken: "123456:ABCDEF"
